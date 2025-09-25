@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTO 2
+https://lb8.strmd.top/secure/yGjSyIXTlWSkCXvrbjDxuwcGWhVflseo/alpha/stream/real-espana-vs-plaza-amador/1/playlist.m3u8
+#EXTINF:-1, EVENTO 3
+https://d3.merichunidya.com:1686/hls/usa.m3u8?md5=KkudfBKf9j7GHkFa48aEOg&expires=1757796586
+#EXTINF:-1, EVENTO 4
+https://lb3.strmd.top/secure/olxXiyoNsXgWOSboRjQLUTLdCBVHWNRO/alpha/stream/real-espana-vs-plaza-amador/1/playlist.m3u8
